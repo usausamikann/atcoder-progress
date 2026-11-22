@@ -6656,6 +6656,13 @@
     "is_experimental": false,
     "name": "Concatenation of Prefixes"
   },
+  "abc480_e": {
+    "contest_id": "abc480",
+    "difficulty": 1355,
+    "index": "E",
+    "is_experimental": false,
+    "name": "Product-Bounded Arithmetic Sequences"
+  },
   "abc481_a": {
     "contest_id": "abc481",
     "difficulty": -867,
@@ -6788,6 +6795,13 @@
     "index": "D",
     "is_experimental": false,
     "name": "ABC|ABC|ABC"
+  },
+  "abc485_e": {
+    "contest_id": "abc485",
+    "difficulty": 1240,
+    "index": "E",
+    "is_experimental": false,
+    "name": "Colorful Route"
   },
   "abl_d": {
     "contest_id": "abl",

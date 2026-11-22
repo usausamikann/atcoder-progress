@@ -18163,19 +18163,20 @@
   {
     "contest_id": "abc478",
     "difficulty": 426,
-    "first_ac_epoch": null,
+    "first_ac_epoch": 1795306362,
     "first_submission_epoch": 1795261302,
     "index": "C",
     "is_experimental": false,
-    "last_result": "WA",
-    "last_submission_epoch": 1795261302,
-    "last_submission_id": 80965451,
+    "last_result": "AC",
+    "last_submission_epoch": 1795306362,
+    "last_submission_id": 81023249,
     "problem_id": "abc478_c",
-    "solved": false,
-    "submission_count": 1,
+    "solved": true,
+    "submission_count": 2,
     "title": "Sort Subarray",
     "url": "https://atcoder.jp/contests/abc478/tasks/abc478_c",
     "verdict_counts": {
+      "AC": 1,
       "WA": 1
     }
   },
@@ -18410,6 +18411,25 @@
     "verdict_counts": {
       "AC": 1,
       "RE": 2
+    }
+  },
+  {
+    "contest_id": "abc480",
+    "difficulty": 1355,
+    "first_ac_epoch": 1795312267,
+    "first_submission_epoch": 1795312267,
+    "index": "E",
+    "is_experimental": false,
+    "last_result": "AC",
+    "last_submission_epoch": 1795312267,
+    "last_submission_id": 81024184,
+    "problem_id": "abc480_e",
+    "solved": true,
+    "submission_count": 1,
+    "title": "Product-Bounded Arithmetic Sequences",
+    "url": "https://atcoder.jp/contests/abc480/tasks/abc480_e",
+    "verdict_counts": {
+      "AC": 1
     }
   },
   {
@@ -18771,6 +18791,25 @@
     "submission_count": 1,
     "title": "ABC|ABC|ABC",
     "url": "https://atcoder.jp/contests/abc485/tasks/abc485_d",
+    "verdict_counts": {
+      "AC": 1
+    }
+  },
+  {
+    "contest_id": "abc485",
+    "difficulty": 1240,
+    "first_ac_epoch": 1795301493,
+    "first_submission_epoch": 1795301493,
+    "index": "E",
+    "is_experimental": false,
+    "last_result": "AC",
+    "last_submission_epoch": 1795301493,
+    "last_submission_id": 81022917,
+    "problem_id": "abc485_e",
+    "solved": true,
+    "submission_count": 1,
+    "title": "Colorful Route",
+    "url": "https://atcoder.jp/contests/abc485/tasks/abc485_e",
     "verdict_counts": {
       "AC": 1
     }

@@ -10,15 +10,15 @@
     },
     "C": {
       "attempted": 165,
-      "solved": 162
+      "solved": 163
     },
     "D": {
       "attempted": 289,
       "solved": 289
     },
     "E": {
-      "attempted": 240,
-      "solved": 240
+      "attempted": 242,
+      "solved": 242
     },
     "F": {
       "attempted": 60,
@@ -29,11 +29,38 @@
       "solved": 16
     }
   },
-  "attempted_problem_count": 1085,
-  "latest_submission_epoch": 1795264172,
-  "latest_submission_id": 80989563,
-  "latest_submission_utc": "2026-11-21T12:29:32+00:00",
+  "attempted_problem_count": 1087,
+  "latest_submission_epoch": 1795312267,
+  "latest_submission_id": 81024184,
+  "latest_submission_utc": "2026-11-22T01:51:07+00:00",
   "recently_solved_problems": [
+    {
+      "contest_id": "abc480",
+      "difficulty": 1355,
+      "first_ac_epoch": 1795312267,
+      "index": "E",
+      "problem_id": "abc480_e",
+      "title": "Product-Bounded Arithmetic Sequences",
+      "url": "https://atcoder.jp/contests/abc480/tasks/abc480_e"
+    },
+    {
+      "contest_id": "abc478",
+      "difficulty": 426,
+      "first_ac_epoch": 1795306362,
+      "index": "C",
+      "problem_id": "abc478_c",
+      "title": "Sort Subarray",
+      "url": "https://atcoder.jp/contests/abc478/tasks/abc478_c"
+    },
+    {
+      "contest_id": "abc485",
+      "difficulty": 1240,
+      "first_ac_epoch": 1795301493,
+      "index": "E",
+      "problem_id": "abc485_e",
+      "title": "Colorful Route",
+      "url": "https://atcoder.jp/contests/abc485/tasks/abc485_e"
+    },
     {
       "contest_id": "abc485",
       "difficulty": 762,
@@ -276,40 +303,12 @@
       "problem_id": "abc439_b",
       "title": "Happy Number",
       "url": "https://atcoder.jp/contests/abc439/tasks/abc439_b"
-    },
-    {
-      "contest_id": "abc439",
-      "difficulty": -1184,
-      "first_ac_epoch": 1794392398,
-      "index": "A",
-      "problem_id": "abc439_a",
-      "title": "2^n - 2*n",
-      "url": "https://atcoder.jp/contests/abc439/tasks/abc439_a"
-    },
-    {
-      "contest_id": "ahc074",
-      "difficulty": 3773,
-      "first_ac_epoch": 1794125306,
-      "index": "A",
-      "problem_id": "ahc074_a",
-      "title": "Layered Barcode Display",
-      "url": "https://atcoder.jp/contests/ahc074/tasks/ahc074_a"
-    },
-    {
-      "contest_id": "abc483",
-      "difficulty": 1473,
-      "first_ac_epoch": 1794058468,
-      "index": "E",
-      "problem_id": "abc483_e",
-      "title": "Typo Pairs",
-      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_e"
     }
   ],
   "schema_version": 1,
-  "solved_problem_count": 1070,
-  "submission_count": 1837,
+  "solved_problem_count": 1073,
+  "submission_count": 1840,
   "submissions_by_jst_day_recent_90": {
-    "2026-03-21": 15,
     "2026-03-23": 6,
     "2026-03-24": 6,
     "2026-03-25": 1,
@@ -398,18 +397,19 @@
     "2026-11-18": 1,
     "2026-11-19": 8,
     "2026-11-20": 6,
-    "2026-11-21": 7
+    "2026-11-21": 7,
+    "2026-11-22": 3
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 870
+    "2026": 873
   },
-  "unresolved_problem_count": 15,
+  "unresolved_problem_count": 14,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1215,
+    "AC": 1218,
     "CE": 12,
     "MLE": 5,
     "RE": 59,
