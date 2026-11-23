@@ -11033,15 +11033,15 @@
     "index": "E",
     "is_experimental": false,
     "last_result": "AC",
-    "last_submission_epoch": 1766656663,
-    "last_submission_id": 71964242,
+    "last_submission_epoch": 1795429949,
+    "last_submission_id": 81047276,
     "problem_id": "abc404_e",
     "solved": true,
-    "submission_count": 1,
+    "submission_count": 2,
     "title": "Bowls and Beans",
     "url": "https://atcoder.jp/contests/abc404/tasks/abc404_e",
     "verdict_counts": {
-      "AC": 1
+      "AC": 2
     }
   },
   {
