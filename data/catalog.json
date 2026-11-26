@@ -3940,6 +3940,13 @@
     "is_experimental": false,
     "name": "Forbidden Prefix"
   },
+  "abc403_f": {
+    "contest_id": "abc403",
+    "difficulty": 1733,
+    "index": "F",
+    "is_experimental": false,
+    "name": "Shortest One Formula"
+  },
   "abc403_g": {
     "contest_id": "abc403",
     "difficulty": 2028,

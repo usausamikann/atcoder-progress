@@ -21,19 +21,28 @@
       "solved": 242
     },
     "F": {
-      "attempted": 60,
-      "solved": 58
+      "attempted": 61,
+      "solved": 59
     },
     "G": {
       "attempted": 16,
       "solved": 16
     }
   },
-  "attempted_problem_count": 1087,
-  "latest_submission_epoch": 1795616146,
-  "latest_submission_id": 81081289,
-  "latest_submission_utc": "2026-11-25T14:15:46+00:00",
+  "attempted_problem_count": 1088,
+  "latest_submission_epoch": 1795663266,
+  "latest_submission_id": 81086017,
+  "latest_submission_utc": "2026-11-26T03:21:06+00:00",
   "recently_solved_problems": [
+    {
+      "contest_id": "abc403",
+      "difficulty": 1733,
+      "first_ac_epoch": 1795663266,
+      "index": "F",
+      "problem_id": "abc403_f",
+      "title": "Shortest One Formula",
+      "url": "https://atcoder.jp/contests/abc403/tasks/abc403_f"
+    },
     {
       "contest_id": "abc480",
       "difficulty": 1355,
@@ -294,22 +303,12 @@
       "problem_id": "abc439_c",
       "title": "2026",
       "url": "https://atcoder.jp/contests/abc439/tasks/abc439_c"
-    },
-    {
-      "contest_id": "abc439",
-      "difficulty": -469,
-      "first_ac_epoch": 1794392668,
-      "index": "B",
-      "problem_id": "abc439_b",
-      "title": "Happy Number",
-      "url": "https://atcoder.jp/contests/abc439/tasks/abc439_b"
     }
   ],
   "schema_version": 1,
-  "solved_problem_count": 1073,
-  "submission_count": 1845,
+  "solved_problem_count": 1074,
+  "submission_count": 1851,
   "submissions_by_jst_day_recent_90": {
-    "2026-03-25": 1,
     "2026-03-26": 6,
     "2026-03-27": 7,
     "2026-03-29": 2,
@@ -398,22 +397,23 @@
     "2026-11-21": 7,
     "2026-11-22": 3,
     "2026-11-23": 4,
-    "2026-11-25": 1
+    "2026-11-25": 1,
+    "2026-11-26": 6
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 878
+    "2026": 884
   },
   "unresolved_problem_count": 14,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1223,
+    "AC": 1227,
     "CE": 12,
     "MLE": 5,
     "RE": 59,
     "TLE": 89,
-    "WA": 457
+    "WA": 459
   }
 }
