@@ -10935,15 +10935,15 @@
     "index": "F",
     "is_experimental": false,
     "last_result": "AC",
-    "last_submission_epoch": 1795663266,
-    "last_submission_id": 81086017,
+    "last_submission_epoch": 1795759107,
+    "last_submission_id": 81101366,
     "problem_id": "abc403_f",
     "solved": true,
-    "submission_count": 1,
+    "submission_count": 2,
     "title": "Shortest One Formula",
     "url": "https://atcoder.jp/contests/abc403/tasks/abc403_f",
     "verdict_counts": {
-      "AC": 1
+      "AC": 2
     }
   },
   {
