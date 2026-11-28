@@ -18892,6 +18892,102 @@
     }
   },
   {
+    "contest_id": "abc486",
+    "difficulty": -786,
+    "first_ac_epoch": 1795867337,
+    "first_submission_epoch": 1795867337,
+    "index": "A",
+    "is_experimental": false,
+    "last_result": "AC",
+    "last_submission_epoch": 1795867337,
+    "last_submission_id": 81122188,
+    "problem_id": "abc486_a",
+    "solved": true,
+    "submission_count": 1,
+    "title": "Phonetic Alphabet ",
+    "url": "https://atcoder.jp/contests/abc486/tasks/abc486_a",
+    "verdict_counts": {
+      "AC": 1
+    }
+  },
+  {
+    "contest_id": "abc486",
+    "difficulty": -425,
+    "first_ac_epoch": 1795867516,
+    "first_submission_epoch": 1795867516,
+    "index": "B",
+    "is_experimental": false,
+    "last_result": "AC",
+    "last_submission_epoch": 1795867516,
+    "last_submission_id": 81126729,
+    "problem_id": "abc486_b",
+    "solved": true,
+    "submission_count": 1,
+    "title": "Player Substitution",
+    "url": "https://atcoder.jp/contests/abc486/tasks/abc486_b",
+    "verdict_counts": {
+      "AC": 1
+    }
+  },
+  {
+    "contest_id": "abc486",
+    "difficulty": 149,
+    "first_ac_epoch": 1795867760,
+    "first_submission_epoch": 1795867760,
+    "index": "C",
+    "is_experimental": false,
+    "last_result": "AC",
+    "last_submission_epoch": 1795867760,
+    "last_submission_id": 81130976,
+    "problem_id": "abc486_c",
+    "solved": true,
+    "submission_count": 1,
+    "title": "Skip Lighting",
+    "url": "https://atcoder.jp/contests/abc486/tasks/abc486_c",
+    "verdict_counts": {
+      "AC": 1
+    }
+  },
+  {
+    "contest_id": "abc486",
+    "difficulty": 676,
+    "first_ac_epoch": 1795868818,
+    "first_submission_epoch": 1795868498,
+    "index": "D",
+    "is_experimental": false,
+    "last_result": "AC",
+    "last_submission_epoch": 1795868818,
+    "last_submission_id": 81141849,
+    "problem_id": "abc486_d",
+    "solved": true,
+    "submission_count": 3,
+    "title": "Monsters",
+    "url": "https://atcoder.jp/contests/abc486/tasks/abc486_d",
+    "verdict_counts": {
+      "AC": 1,
+      "RE": 2
+    }
+  },
+  {
+    "contest_id": "abc486",
+    "difficulty": 1208,
+    "first_ac_epoch": null,
+    "first_submission_epoch": 1795870803,
+    "index": "E",
+    "is_experimental": false,
+    "last_result": "TLE",
+    "last_submission_epoch": 1795872196,
+    "last_submission_id": 81159375,
+    "problem_id": "abc486_e",
+    "solved": false,
+    "submission_count": 4,
+    "title": "Increasing Walk",
+    "url": "https://atcoder.jp/contests/abc486/tasks/abc486_e",
+    "verdict_counts": {
+      "TLE": 4
+    }
+  },
+  {
     "contest_id": "abl",
     "difficulty": 1283,
     "first_ac_epoch": 1770038655,

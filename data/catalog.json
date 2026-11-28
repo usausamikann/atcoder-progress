@@ -6831,6 +6831,41 @@
     "is_experimental": false,
     "name": "Colorful Route"
   },
+  "abc486_a": {
+    "contest_id": "abc486",
+    "difficulty": -786,
+    "index": "A",
+    "is_experimental": false,
+    "name": "Phonetic Alphabet "
+  },
+  "abc486_b": {
+    "contest_id": "abc486",
+    "difficulty": -425,
+    "index": "B",
+    "is_experimental": false,
+    "name": "Player Substitution"
+  },
+  "abc486_c": {
+    "contest_id": "abc486",
+    "difficulty": 149,
+    "index": "C",
+    "is_experimental": false,
+    "name": "Skip Lighting"
+  },
+  "abc486_d": {
+    "contest_id": "abc486",
+    "difficulty": 676,
+    "index": "D",
+    "is_experimental": false,
+    "name": "Monsters"
+  },
+  "abc486_e": {
+    "contest_id": "abc486",
+    "difficulty": 1208,
+    "index": "E",
+    "is_experimental": false,
+    "name": "Increasing Walk"
+  },
   "abl_d": {
     "contest_id": "abl",
     "difficulty": 1283,

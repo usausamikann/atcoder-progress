@@ -1,23 +1,23 @@
 {
   "abc_index": {
     "A": {
-      "attempted": 97,
-      "solved": 96
+      "attempted": 98,
+      "solved": 97
     },
     "B": {
-      "attempted": 98,
-      "solved": 96
+      "attempted": 99,
+      "solved": 97
     },
     "C": {
-      "attempted": 165,
-      "solved": 163
+      "attempted": 166,
+      "solved": 164
     },
     "D": {
-      "attempted": 289,
-      "solved": 289
+      "attempted": 290,
+      "solved": 290
     },
     "E": {
-      "attempted": 242,
+      "attempted": 243,
       "solved": 242
     },
     "F": {
@@ -29,11 +29,47 @@
       "solved": 16
     }
   },
-  "attempted_problem_count": 1091,
-  "latest_submission_epoch": 1795837998,
-  "latest_submission_id": 81113445,
-  "latest_submission_utc": "2026-11-28T03:53:18+00:00",
+  "attempted_problem_count": 1096,
+  "latest_submission_epoch": 1795872196,
+  "latest_submission_id": 81159375,
+  "latest_submission_utc": "2026-11-28T13:23:16+00:00",
   "recently_solved_problems": [
+    {
+      "contest_id": "abc486",
+      "difficulty": 676,
+      "first_ac_epoch": 1795868818,
+      "index": "D",
+      "problem_id": "abc486_d",
+      "title": "Monsters",
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_d"
+    },
+    {
+      "contest_id": "abc486",
+      "difficulty": 149,
+      "first_ac_epoch": 1795867760,
+      "index": "C",
+      "problem_id": "abc486_c",
+      "title": "Skip Lighting",
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_c"
+    },
+    {
+      "contest_id": "abc486",
+      "difficulty": -425,
+      "first_ac_epoch": 1795867516,
+      "index": "B",
+      "problem_id": "abc486_b",
+      "title": "Player Substitution",
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_b"
+    },
+    {
+      "contest_id": "abc486",
+      "difficulty": -786,
+      "first_ac_epoch": 1795867337,
+      "index": "A",
+      "problem_id": "abc486_a",
+      "title": "Phonetic Alphabet ",
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_a"
+    },
     {
       "contest_id": "abc409",
       "difficulty": 1580,
@@ -267,47 +303,11 @@
       "problem_id": "abc467_b",
       "title": "Keep the Change",
       "url": "https://atcoder.jp/contests/abc467/tasks/abc467_b"
-    },
-    {
-      "contest_id": "abc467",
-      "difficulty": -262,
-      "first_ac_epoch": 1794454281,
-      "index": "A",
-      "problem_id": "abc467_a",
-      "title": "Obesity",
-      "url": "https://atcoder.jp/contests/abc467/tasks/abc467_a"
-    },
-    {
-      "contest_id": "abc435",
-      "difficulty": 1385,
-      "first_ac_epoch": 1794402921,
-      "index": "F",
-      "problem_id": "abc435_f",
-      "title": "Cat exercise",
-      "url": "https://atcoder.jp/contests/abc435/tasks/abc435_f"
-    },
-    {
-      "contest_id": "abc436",
-      "difficulty": 208,
-      "first_ac_epoch": 1794400308,
-      "index": "C",
-      "problem_id": "abc436_c",
-      "title": "2x2 Placing",
-      "url": "https://atcoder.jp/contests/abc436/tasks/abc436_c"
-    },
-    {
-      "contest_id": "abc436",
-      "difficulty": -387,
-      "first_ac_epoch": 1794399780,
-      "index": "B",
-      "problem_id": "abc436_b",
-      "title": "Magic Square",
-      "url": "https://atcoder.jp/contests/abc436/tasks/abc436_b"
     }
   ],
   "schema_version": 1,
-  "solved_problem_count": 1077,
-  "submission_count": 1857,
+  "solved_problem_count": 1081,
+  "submission_count": 1867,
   "submissions_by_jst_day_recent_90": {
     "2026-03-29": 2,
     "2026-03-31": 8,
@@ -398,22 +398,22 @@
     "2026-11-25": 1,
     "2026-11-26": 6,
     "2026-11-27": 1,
-    "2026-11-28": 5
+    "2026-11-28": 15
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 890
+    "2026": 900
   },
-  "unresolved_problem_count": 14,
+  "unresolved_problem_count": 15,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1232,
+    "AC": 1236,
     "CE": 12,
     "MLE": 5,
-    "RE": 59,
-    "TLE": 90,
+    "RE": 61,
+    "TLE": 94,
     "WA": 459
   }
 }
