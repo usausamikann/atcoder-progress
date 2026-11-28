@@ -4031,6 +4031,13 @@
     "is_experimental": false,
     "name": "Fruit Lineup"
   },
+  "abc405_f": {
+    "contest_id": "abc405",
+    "difficulty": 1588,
+    "index": "F",
+    "is_experimental": false,
+    "name": "Chord Crossing"
+  },
   "abc405_g": {
     "contest_id": "abc405",
     "difficulty": 2354,
@@ -4072,6 +4079,13 @@
     "index": "E",
     "is_experimental": false,
     "name": "Popcount Sum 3"
+  },
+  "abc406_f": {
+    "contest_id": "abc406",
+    "difficulty": 1470,
+    "index": "F",
+    "is_experimental": false,
+    "name": "Compare Tree Weights"
   },
   "abc407_a": {
     "contest_id": "abc407",
@@ -4184,6 +4198,13 @@
     "index": "E",
     "is_experimental": false,
     "name": "Pair Annihilation"
+  },
+  "abc409_f": {
+    "contest_id": "abc409",
+    "difficulty": 1580,
+    "index": "F",
+    "is_experimental": false,
+    "name": "Connecting Points"
   },
   "abc410_a": {
     "contest_id": "abc410",

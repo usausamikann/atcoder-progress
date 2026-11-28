@@ -21,19 +21,46 @@
       "solved": 242
     },
     "F": {
-      "attempted": 61,
-      "solved": 59
+      "attempted": 64,
+      "solved": 62
     },
     "G": {
       "attempted": 16,
       "solved": 16
     }
   },
-  "attempted_problem_count": 1088,
-  "latest_submission_epoch": 1795759107,
-  "latest_submission_id": 81101366,
-  "latest_submission_utc": "2026-11-27T05:58:27+00:00",
+  "attempted_problem_count": 1091,
+  "latest_submission_epoch": 1795837998,
+  "latest_submission_id": 81113445,
+  "latest_submission_utc": "2026-11-28T03:53:18+00:00",
   "recently_solved_problems": [
+    {
+      "contest_id": "abc409",
+      "difficulty": 1580,
+      "first_ac_epoch": 1795837998,
+      "index": "F",
+      "problem_id": "abc409_f",
+      "title": "Connecting Points",
+      "url": "https://atcoder.jp/contests/abc409/tasks/abc409_f"
+    },
+    {
+      "contest_id": "abc406",
+      "difficulty": 1470,
+      "first_ac_epoch": 1795834575,
+      "index": "F",
+      "problem_id": "abc406_f",
+      "title": "Compare Tree Weights",
+      "url": "https://atcoder.jp/contests/abc406/tasks/abc406_f"
+    },
+    {
+      "contest_id": "abc405",
+      "difficulty": 1588,
+      "first_ac_epoch": 1795829754,
+      "index": "F",
+      "problem_id": "abc405_f",
+      "title": "Chord Crossing",
+      "url": "https://atcoder.jp/contests/abc405/tasks/abc405_f"
+    },
     {
       "contest_id": "abc403",
       "difficulty": 1733,
@@ -276,40 +303,12 @@
       "problem_id": "abc436_b",
       "title": "Magic Square",
       "url": "https://atcoder.jp/contests/abc436/tasks/abc436_b"
-    },
-    {
-      "contest_id": "abc436",
-      "difficulty": -1226,
-      "first_ac_epoch": 1794399255,
-      "index": "A",
-      "problem_id": "abc436_a",
-      "title": "o-padding",
-      "url": "https://atcoder.jp/contests/abc436/tasks/abc436_a"
-    },
-    {
-      "contest_id": "abc439",
-      "difficulty": 1488,
-      "first_ac_epoch": 1794398687,
-      "index": "F",
-      "problem_id": "abc439_f",
-      "title": "Beautiful Kadomatsu",
-      "url": "https://atcoder.jp/contests/abc439/tasks/abc439_f"
-    },
-    {
-      "contest_id": "abc439",
-      "difficulty": 321,
-      "first_ac_epoch": 1794393295,
-      "index": "C",
-      "problem_id": "abc439_c",
-      "title": "2026",
-      "url": "https://atcoder.jp/contests/abc439/tasks/abc439_c"
     }
   ],
   "schema_version": 1,
-  "solved_problem_count": 1074,
-  "submission_count": 1852,
+  "solved_problem_count": 1077,
+  "submission_count": 1857,
   "submissions_by_jst_day_recent_90": {
-    "2026-03-27": 7,
     "2026-03-29": 2,
     "2026-03-31": 8,
     "2026-04-01": 8,
@@ -398,22 +397,23 @@
     "2026-11-23": 4,
     "2026-11-25": 1,
     "2026-11-26": 6,
-    "2026-11-27": 1
+    "2026-11-27": 1,
+    "2026-11-28": 5
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 885
+    "2026": 890
   },
   "unresolved_problem_count": 14,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1228,
+    "AC": 1232,
     "CE": 12,
     "MLE": 5,
     "RE": 59,
-    "TLE": 89,
+    "TLE": 90,
     "WA": 459
   }
 }
