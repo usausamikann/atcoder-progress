@@ -17,8 +17,8 @@
       "solved": 290
     },
     "E": {
-      "attempted": 243,
-      "solved": 243
+      "attempted": 244,
+      "solved": 244
     },
     "F": {
       "attempted": 64,
@@ -29,11 +29,20 @@
       "solved": 16
     }
   },
-  "attempted_problem_count": 1096,
-  "latest_submission_epoch": 1795997948,
-  "latest_submission_id": 81194435,
-  "latest_submission_utc": "2026-11-30T00:19:08+00:00",
+  "attempted_problem_count": 1097,
+  "latest_submission_epoch": 1796049214,
+  "latest_submission_id": 81205305,
+  "latest_submission_utc": "2026-11-30T14:33:34+00:00",
   "recently_solved_problems": [
+    {
+      "contest_id": "abc329",
+      "difficulty": 1539,
+      "first_ac_epoch": 1796049214,
+      "index": "E",
+      "problem_id": "abc329_e",
+      "title": "Stamp",
+      "url": "https://atcoder.jp/contests/abc329/tasks/abc329_e"
+    },
     {
       "contest_id": "abc486",
       "difficulty": 1208,
@@ -294,20 +303,11 @@
       "problem_id": "abc442_f",
       "title": "Diagonal Separation 2",
       "url": "https://atcoder.jp/contests/abc442/tasks/abc442_f"
-    },
-    {
-      "contest_id": "abc443",
-      "difficulty": 1301,
-      "first_ac_epoch": 1794458785,
-      "index": "E",
-      "problem_id": "abc443_e",
-      "title": "Climbing Silver",
-      "url": "https://atcoder.jp/contests/abc443/tasks/abc443_e"
     }
   ],
   "schema_version": 1,
-  "solved_problem_count": 1082,
-  "submission_count": 1869,
+  "solved_problem_count": 1083,
+  "submission_count": 1871,
   "submissions_by_jst_day_recent_90": {
     "2026-03-31": 8,
     "2026-04-01": 8,
@@ -398,22 +398,22 @@
     "2026-11-26": 6,
     "2026-11-27": 1,
     "2026-11-28": 15,
-    "2026-11-30": 2
+    "2026-11-30": 4
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 902
+    "2026": 904
   },
   "unresolved_problem_count": 14,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1237,
+    "AC": 1238,
     "CE": 12,
     "MLE": 5,
     "RE": 61,
     "TLE": 95,
-    "WA": 459
+    "WA": 460
   }
 }
