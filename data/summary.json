@@ -21,19 +21,28 @@
       "solved": 244
     },
     "F": {
-      "attempted": 64,
-      "solved": 62
+      "attempted": 65,
+      "solved": 63
     },
     "G": {
       "attempted": 16,
       "solved": 16
     }
   },
-  "attempted_problem_count": 1097,
-  "latest_submission_epoch": 1796049214,
-  "latest_submission_id": 81205305,
-  "latest_submission_utc": "2026-11-30T14:33:34+00:00",
+  "attempted_problem_count": 1098,
+  "latest_submission_epoch": 1796172370,
+  "latest_submission_id": 81221363,
+  "latest_submission_utc": "2026-12-02T00:46:10+00:00",
   "recently_solved_problems": [
+    {
+      "contest_id": "abc404",
+      "difficulty": 2162,
+      "first_ac_epoch": 1796172370,
+      "index": "F",
+      "problem_id": "abc404_f",
+      "title": "Lost and Pound",
+      "url": "https://atcoder.jp/contests/abc404/tasks/abc404_f"
+    },
     {
       "contest_id": "abc329",
       "difficulty": 1539,
@@ -294,22 +303,12 @@
       "problem_id": "abc460_d",
       "title": "Repeatedly Repainting ",
       "url": "https://atcoder.jp/contests/abc460/tasks/abc460_d"
-    },
-    {
-      "contest_id": "abc442",
-      "difficulty": 1295,
-      "first_ac_epoch": 1794468574,
-      "index": "F",
-      "problem_id": "abc442_f",
-      "title": "Diagonal Separation 2",
-      "url": "https://atcoder.jp/contests/abc442/tasks/abc442_f"
     }
   ],
   "schema_version": 1,
-  "solved_problem_count": 1083,
-  "submission_count": 1871,
+  "solved_problem_count": 1084,
+  "submission_count": 1872,
   "submissions_by_jst_day_recent_90": {
-    "2026-03-31": 8,
     "2026-04-01": 8,
     "2026-04-02": 21,
     "2026-04-03": 13,
@@ -398,18 +397,19 @@
     "2026-11-26": 6,
     "2026-11-27": 1,
     "2026-11-28": 15,
-    "2026-11-30": 4
+    "2026-11-30": 4,
+    "2026-12-02": 1
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 904
+    "2026": 905
   },
   "unresolved_problem_count": 14,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1238,
+    "AC": 1239,
     "CE": 12,
     "MLE": 5,
     "RE": 61,

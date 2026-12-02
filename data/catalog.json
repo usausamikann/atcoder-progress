@@ -3996,6 +3996,13 @@
     "is_experimental": false,
     "name": "Bowls and Beans"
   },
+  "abc404_f": {
+    "contest_id": "abc404",
+    "difficulty": 2162,
+    "index": "F",
+    "is_experimental": false,
+    "name": "Lost and Pound"
+  },
   "abc404_g": {
     "contest_id": "abc404",
     "difficulty": 1894,
