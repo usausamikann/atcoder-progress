@@ -4136,6 +4136,13 @@
     "is_experimental": false,
     "name": "Most Valuable Parentheses"
   },
+  "abc407_f": {
+    "contest_id": "abc407",
+    "difficulty": 1740,
+    "index": "F",
+    "is_experimental": false,
+    "name": "Sums of Sliding Window Maximum"
+  },
   "abc408_a": {
     "contest_id": "abc408",
     "difficulty": -537,
@@ -4254,6 +4261,13 @@
     "index": "E",
     "is_experimental": false,
     "name": "Battles in a Row"
+  },
+  "abc410_f": {
+    "contest_id": "abc410",
+    "difficulty": 1732,
+    "index": "F",
+    "is_experimental": false,
+    "name": "Balanced Rectangles"
   },
   "abc411_a": {
     "contest_id": "abc411",

@@ -21,19 +21,37 @@
       "solved": 244
     },
     "F": {
-      "attempted": 65,
-      "solved": 63
+      "attempted": 67,
+      "solved": 65
     },
     "G": {
       "attempted": 16,
       "solved": 16
     }
   },
-  "attempted_problem_count": 1098,
-  "latest_submission_epoch": 1796172370,
-  "latest_submission_id": 81221363,
-  "latest_submission_utc": "2026-12-02T00:46:10+00:00",
+  "attempted_problem_count": 1100,
+  "latest_submission_epoch": 1796268589,
+  "latest_submission_id": 81235967,
+  "latest_submission_utc": "2026-12-03T03:29:49+00:00",
   "recently_solved_problems": [
+    {
+      "contest_id": "abc410",
+      "difficulty": 1732,
+      "first_ac_epoch": 1796262935,
+      "index": "F",
+      "problem_id": "abc410_f",
+      "title": "Balanced Rectangles",
+      "url": "https://atcoder.jp/contests/abc410/tasks/abc410_f"
+    },
+    {
+      "contest_id": "abc407",
+      "difficulty": 1740,
+      "first_ac_epoch": 1796258618,
+      "index": "F",
+      "problem_id": "abc407_f",
+      "title": "Sums of Sliding Window Maximum",
+      "url": "https://atcoder.jp/contests/abc407/tasks/abc407_f"
+    },
     {
       "contest_id": "abc404",
       "difficulty": 2162,
@@ -285,31 +303,12 @@
       "problem_id": "abc343_e",
       "title": "7x7x7",
       "url": "https://atcoder.jp/contests/abc343/tasks/abc343_e"
-    },
-    {
-      "contest_id": "abc460",
-      "difficulty": 1362,
-      "first_ac_epoch": 1794800073,
-      "index": "E",
-      "problem_id": "abc460_e",
-      "title": "x + y ≡ x + y",
-      "url": "https://atcoder.jp/contests/abc460/tasks/abc460_e"
-    },
-    {
-      "contest_id": "abc460",
-      "difficulty": 1216,
-      "first_ac_epoch": 1794798051,
-      "index": "D",
-      "problem_id": "abc460_d",
-      "title": "Repeatedly Repainting ",
-      "url": "https://atcoder.jp/contests/abc460/tasks/abc460_d"
     }
   ],
   "schema_version": 1,
-  "solved_problem_count": 1084,
-  "submission_count": 1872,
+  "solved_problem_count": 1086,
+  "submission_count": 1876,
   "submissions_by_jst_day_recent_90": {
-    "2026-04-01": 8,
     "2026-04-02": 21,
     "2026-04-03": 13,
     "2026-04-04": 8,
@@ -398,22 +397,23 @@
     "2026-11-27": 1,
     "2026-11-28": 15,
     "2026-11-30": 4,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-03": 4
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 905
+    "2026": 909
   },
   "unresolved_problem_count": 14,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1239,
+    "AC": 1242,
     "CE": 12,
     "MLE": 5,
     "RE": 61,
     "TLE": 95,
-    "WA": 460
+    "WA": 461
   }
 }
