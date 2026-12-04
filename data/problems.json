@@ -10682,17 +10682,17 @@
     "index": "D",
     "is_experimental": false,
     "last_result": "AC",
-    "last_submission_epoch": 1748344024,
-    "last_submission_id": 66203726,
+    "last_submission_epoch": 1796297943,
+    "last_submission_id": 81241992,
     "problem_id": "abc401_d",
     "solved": true,
-    "submission_count": 4,
+    "submission_count": 7,
     "title": "Logical Filling",
     "url": "https://atcoder.jp/contests/abc401/tasks/abc401_d",
     "verdict_counts": {
-      "AC": 1,
+      "AC": 2,
       "RE": 1,
-      "WA": 2
+      "WA": 4
     }
   },
   {
