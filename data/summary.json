@@ -30,9 +30,9 @@
     }
   },
   "attempted_problem_count": 1100,
-  "latest_submission_epoch": 1796297943,
-  "latest_submission_id": 81241992,
-  "latest_submission_utc": "2026-12-03T11:39:03+00:00",
+  "latest_submission_epoch": 1796438499,
+  "latest_submission_id": 81260871,
+  "latest_submission_utc": "2026-12-05T02:41:39+00:00",
   "recently_solved_problems": [
     {
       "contest_id": "abc410",
@@ -307,9 +307,8 @@
   ],
   "schema_version": 1,
   "solved_problem_count": 1086,
-  "submission_count": 1879,
+  "submission_count": 1888,
   "submissions_by_jst_day_recent_90": {
-    "2026-04-02": 21,
     "2026-04-03": 13,
     "2026-04-04": 8,
     "2026-04-05": 2,
@@ -398,22 +397,23 @@
     "2026-11-28": 15,
     "2026-11-30": 4,
     "2026-12-02": 1,
-    "2026-12-03": 7
+    "2026-12-03": 7,
+    "2026-12-05": 9
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 912
+    "2026": 921
   },
   "unresolved_problem_count": 14,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1243,
+    "AC": 1249,
     "CE": 12,
     "MLE": 5,
     "RE": 61,
-    "TLE": 95,
-    "WA": 463
+    "TLE": 96,
+    "WA": 465
   }
 }
