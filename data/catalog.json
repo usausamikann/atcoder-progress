@@ -6894,6 +6894,34 @@
     "is_experimental": false,
     "name": "Increasing Walk"
   },
+  "abc487_a": {
+    "contest_id": "abc487",
+    "difficulty": -777,
+    "index": "A",
+    "is_experimental": false,
+    "name": "Inch"
+  },
+  "abc487_b": {
+    "contest_id": "abc487",
+    "difficulty": -91,
+    "index": "B",
+    "is_experimental": false,
+    "name": "D/vided by 2"
+  },
+  "abc487_c": {
+    "contest_id": "abc487",
+    "difficulty": 511,
+    "index": "C",
+    "is_experimental": false,
+    "name": "Melonpan"
+  },
+  "abc487_d": {
+    "contest_id": "abc487",
+    "difficulty": 1200,
+    "index": "D",
+    "is_experimental": false,
+    "name": "Two stamps"
+  },
   "abl_d": {
     "contest_id": "abl",
     "difficulty": 1283,

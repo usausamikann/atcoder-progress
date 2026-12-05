@@ -1,20 +1,20 @@
 {
   "abc_index": {
     "A": {
-      "attempted": 98,
-      "solved": 97
+      "attempted": 99,
+      "solved": 98
     },
     "B": {
-      "attempted": 99,
-      "solved": 97
+      "attempted": 100,
+      "solved": 98
     },
     "C": {
-      "attempted": 166,
-      "solved": 164
+      "attempted": 167,
+      "solved": 165
     },
     "D": {
-      "attempted": 290,
-      "solved": 290
+      "attempted": 291,
+      "solved": 291
     },
     "E": {
       "attempted": 244,
@@ -29,11 +29,47 @@
       "solved": 16
     }
   },
-  "attempted_problem_count": 1100,
-  "latest_submission_epoch": 1796438499,
-  "latest_submission_id": 81260871,
-  "latest_submission_utc": "2026-12-05T02:41:39+00:00",
+  "attempted_problem_count": 1104,
+  "latest_submission_epoch": 1796475402,
+  "latest_submission_id": 81307176,
+  "latest_submission_utc": "2026-12-05T12:56:42+00:00",
   "recently_solved_problems": [
+    {
+      "contest_id": "abc487",
+      "difficulty": 1200,
+      "first_ac_epoch": 1796475402,
+      "index": "D",
+      "problem_id": "abc487_d",
+      "title": "Two stamps",
+      "url": "https://atcoder.jp/contests/abc487/tasks/abc487_d"
+    },
+    {
+      "contest_id": "abc487",
+      "difficulty": 511,
+      "first_ac_epoch": 1796473575,
+      "index": "C",
+      "problem_id": "abc487_c",
+      "title": "Melonpan",
+      "url": "https://atcoder.jp/contests/abc487/tasks/abc487_c"
+    },
+    {
+      "contest_id": "abc487",
+      "difficulty": -91,
+      "first_ac_epoch": 1796472404,
+      "index": "B",
+      "problem_id": "abc487_b",
+      "title": "D/vided by 2",
+      "url": "https://atcoder.jp/contests/abc487/tasks/abc487_b"
+    },
+    {
+      "contest_id": "abc487",
+      "difficulty": -777,
+      "first_ac_epoch": 1796472125,
+      "index": "A",
+      "problem_id": "abc487_a",
+      "title": "Inch",
+      "url": "https://atcoder.jp/contests/abc487/tasks/abc487_a"
+    },
     {
       "contest_id": "abc410",
       "difficulty": 1732,
@@ -267,47 +303,11 @@
       "problem_id": "abc454_e",
       "title": "LRUD Moving",
       "url": "https://atcoder.jp/contests/abc454/tasks/abc454_e"
-    },
-    {
-      "contest_id": "abc462",
-      "difficulty": 1226,
-      "first_ac_epoch": 1795047969,
-      "index": "E",
-      "problem_id": "abc462_e",
-      "title": "Alternating Costs",
-      "url": "https://atcoder.jp/contests/abc462/tasks/abc462_e"
-    },
-    {
-      "contest_id": "abc458",
-      "difficulty": 1309,
-      "first_ac_epoch": 1795013964,
-      "index": "E",
-      "problem_id": "abc458_e",
-      "title": "Count 123",
-      "url": "https://atcoder.jp/contests/abc458/tasks/abc458_e"
-    },
-    {
-      "contest_id": "abc459",
-      "difficulty": 1298,
-      "first_ac_epoch": 1794834889,
-      "index": "E",
-      "problem_id": "abc459_e",
-      "title": "Select from Subtrees",
-      "url": "https://atcoder.jp/contests/abc459/tasks/abc459_e"
-    },
-    {
-      "contest_id": "abc343",
-      "difficulty": 1802,
-      "first_ac_epoch": 1794825459,
-      "index": "E",
-      "problem_id": "abc343_e",
-      "title": "7x7x7",
-      "url": "https://atcoder.jp/contests/abc343/tasks/abc343_e"
     }
   ],
   "schema_version": 1,
-  "solved_problem_count": 1086,
-  "submission_count": 1888,
+  "solved_problem_count": 1090,
+  "submission_count": 1892,
   "submissions_by_jst_day_recent_90": {
     "2026-04-03": 13,
     "2026-04-04": 8,
@@ -398,18 +398,18 @@
     "2026-11-30": 4,
     "2026-12-02": 1,
     "2026-12-03": 7,
-    "2026-12-05": 9
+    "2026-12-05": 13
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 921
+    "2026": 925
   },
   "unresolved_problem_count": 14,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1249,
+    "AC": 1253,
     "CE": 12,
     "MLE": 5,
     "RE": 61,
