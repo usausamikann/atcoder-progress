@@ -11325,15 +11325,15 @@
     "index": "D",
     "is_experimental": false,
     "last_result": "AC",
-    "last_submission_epoch": 1796438499,
-    "last_submission_id": 81260871,
+    "last_submission_epoch": 1796550941,
+    "last_submission_id": 81335402,
     "problem_id": "abc406_d",
     "solved": true,
-    "submission_count": 8,
+    "submission_count": 10,
     "title": "Garbage Removal",
     "url": "https://atcoder.jp/contests/abc406/tasks/abc406_d",
     "verdict_counts": {
-      "AC": 3,
+      "AC": 5,
       "RE": 1,
       "TLE": 1,
       "WA": 3
@@ -19138,6 +19138,25 @@
     "submission_count": 1,
     "title": "Two stamps",
     "url": "https://atcoder.jp/contests/abc487/tasks/abc487_d",
+    "verdict_counts": {
+      "AC": 1
+    }
+  },
+  {
+    "contest_id": "abc487",
+    "difficulty": 1723,
+    "first_ac_epoch": 1796546133,
+    "first_submission_epoch": 1796546133,
+    "index": "F",
+    "is_experimental": false,
+    "last_result": "AC",
+    "last_submission_epoch": 1796546133,
+    "last_submission_id": 81334372,
+    "problem_id": "abc487_f",
+    "solved": true,
+    "submission_count": 1,
+    "title": "Uninchet",
+    "url": "https://atcoder.jp/contests/abc487/tasks/abc487_f",
     "verdict_counts": {
       "AC": 1
     }

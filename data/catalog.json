@@ -6922,6 +6922,13 @@
     "is_experimental": false,
     "name": "Two stamps"
   },
+  "abc487_f": {
+    "contest_id": "abc487",
+    "difficulty": 1723,
+    "index": "F",
+    "is_experimental": false,
+    "name": "Uninchet"
+  },
   "abl_d": {
     "contest_id": "abl",
     "difficulty": 1283,
