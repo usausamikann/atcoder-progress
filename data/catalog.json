@@ -6929,6 +6929,13 @@
     "is_experimental": false,
     "name": "Uninchet"
   },
+  "abc489_e": {
+    "contest_id": "abc489",
+    "difficulty": 1466,
+    "index": "E",
+    "is_experimental": false,
+    "name": "Two Santas"
+  },
   "abl_d": {
     "contest_id": "abl",
     "difficulty": 1283,

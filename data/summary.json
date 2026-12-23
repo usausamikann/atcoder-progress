@@ -17,8 +17,8 @@
       "solved": 291
     },
     "E": {
-      "attempted": 244,
-      "solved": 244
+      "attempted": 245,
+      "solved": 245
     },
     "F": {
       "attempted": 68,
@@ -29,11 +29,20 @@
       "solved": 16
     }
   },
-  "attempted_problem_count": 1105,
-  "latest_submission_epoch": 1797741274,
-  "latest_submission_id": 81564240,
-  "latest_submission_utc": "2026-12-20T04:34:34+00:00",
+  "attempted_problem_count": 1106,
+  "latest_submission_epoch": 1798002794,
+  "latest_submission_id": 81628281,
+  "latest_submission_utc": "2026-12-23T05:13:14+00:00",
   "recently_solved_problems": [
+    {
+      "contest_id": "abc489",
+      "difficulty": 1466,
+      "first_ac_epoch": 1798002794,
+      "index": "E",
+      "problem_id": "abc489_e",
+      "title": "Two Santas",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_e"
+    },
     {
       "contest_id": "abc487",
       "difficulty": 1723,
@@ -294,22 +303,12 @@
       "problem_id": "abc482_e",
       "title": "Diameter Endpoint Colors",
       "url": "https://atcoder.jp/contests/abc482/tasks/abc482_e"
-    },
-    {
-      "contest_id": "abc478",
-      "difficulty": 1376,
-      "first_ac_epoch": 1795081809,
-      "index": "E",
-      "problem_id": "abc478_e",
-      "title": "lt and le",
-      "url": "https://atcoder.jp/contests/abc478/tasks/abc478_e"
     }
   ],
   "schema_version": 1,
-  "solved_problem_count": 1091,
-  "submission_count": 1896,
+  "solved_problem_count": 1092,
+  "submission_count": 1897,
   "submissions_by_jst_day_recent_90": {
-    "2026-04-05": 2,
     "2026-04-06": 4,
     "2026-04-07": 8,
     "2026-04-08": 2,
@@ -398,18 +397,19 @@
     "2026-12-03": 7,
     "2026-12-05": 13,
     "2026-12-06": 3,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-23": 1
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 929
+    "2026": 930
   },
   "unresolved_problem_count": 14,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1257,
+    "AC": 1258,
     "CE": 12,
     "MLE": 5,
     "RE": 61,

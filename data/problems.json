@@ -19162,6 +19162,25 @@
     }
   },
   {
+    "contest_id": "abc489",
+    "difficulty": 1466,
+    "first_ac_epoch": 1798002794,
+    "first_submission_epoch": 1798002794,
+    "index": "E",
+    "is_experimental": false,
+    "last_result": "AC",
+    "last_submission_epoch": 1798002794,
+    "last_submission_id": 81628281,
+    "problem_id": "abc489_e",
+    "solved": true,
+    "submission_count": 1,
+    "title": "Two Santas",
+    "url": "https://atcoder.jp/contests/abc489/tasks/abc489_e",
+    "verdict_counts": {
+      "AC": 1
+    }
+  },
+  {
     "contest_id": "abl",
     "difficulty": 1283,
     "first_ac_epoch": 1770038655,

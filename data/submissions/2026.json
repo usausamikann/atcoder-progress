@@ -11146,5 +11146,17 @@
     "problem_id": "abc256_h",
     "result": "AC",
     "user_id": "usausamikann"
+  },
+  {
+    "contest_id": "abc489",
+    "epoch_second": 1798002794,
+    "execution_time": 684,
+    "id": 81628281,
+    "language": "C++23 (GCC 15.2.0)",
+    "length": 11647,
+    "point": 450.0,
+    "problem_id": "abc489_e",
+    "result": "AC",
+    "user_id": "usausamikann"
   }
 ]
