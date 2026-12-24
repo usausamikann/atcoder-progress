@@ -25,15 +25,24 @@
       "solved": 66
     },
     "G": {
-      "attempted": 16,
-      "solved": 16
+      "attempted": 17,
+      "solved": 17
     }
   },
-  "attempted_problem_count": 1106,
-  "latest_submission_epoch": 1798002794,
-  "latest_submission_id": 81628281,
-  "latest_submission_utc": "2026-12-23T05:13:14+00:00",
+  "attempted_problem_count": 1107,
+  "latest_submission_epoch": 1798123632,
+  "latest_submission_id": 81648754,
+  "latest_submission_utc": "2026-12-24T14:47:12+00:00",
   "recently_solved_problems": [
+    {
+      "contest_id": "abc350",
+      "difficulty": 2058,
+      "first_ac_epoch": 1798123632,
+      "index": "G",
+      "problem_id": "abc350_g",
+      "title": "Mediator",
+      "url": "https://atcoder.jp/contests/abc350/tasks/abc350_g"
+    },
     {
       "contest_id": "abc489",
       "difficulty": 1466,
@@ -294,22 +303,12 @@
       "problem_id": "abc481_e",
       "title": "Most Brilliant Starry Sky",
       "url": "https://atcoder.jp/contests/abc481/tasks/abc481_e"
-    },
-    {
-      "contest_id": "abc482",
-      "difficulty": 1531,
-      "first_ac_epoch": 1795094107,
-      "index": "E",
-      "problem_id": "abc482_e",
-      "title": "Diameter Endpoint Colors",
-      "url": "https://atcoder.jp/contests/abc482/tasks/abc482_e"
     }
   ],
   "schema_version": 1,
-  "solved_problem_count": 1092,
-  "submission_count": 1897,
+  "solved_problem_count": 1093,
+  "submission_count": 1898,
   "submissions_by_jst_day_recent_90": {
-    "2026-04-06": 4,
     "2026-04-07": 8,
     "2026-04-08": 2,
     "2026-04-09": 1,
@@ -398,18 +397,19 @@
     "2026-12-05": 13,
     "2026-12-06": 3,
     "2026-12-20": 1,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-24": 1
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 930
+    "2026": 931
   },
   "unresolved_problem_count": 14,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1258,
+    "AC": 1259,
     "CE": 12,
     "MLE": 5,
     "RE": 61,

@@ -2967,6 +2967,13 @@
     "is_experimental": false,
     "name": "Toward 0"
   },
+  "abc350_g": {
+    "contest_id": "abc350",
+    "difficulty": 2058,
+    "index": "G",
+    "is_experimental": false,
+    "name": "Mediator"
+  },
   "abc351_d": {
     "contest_id": "abc351",
     "difficulty": 974,
