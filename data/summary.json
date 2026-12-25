@@ -21,19 +21,28 @@
       "solved": 245
     },
     "F": {
-      "attempted": 68,
-      "solved": 66
+      "attempted": 69,
+      "solved": 67
     },
     "G": {
       "attempted": 17,
       "solved": 17
     }
   },
-  "attempted_problem_count": 1107,
-  "latest_submission_epoch": 1798123632,
-  "latest_submission_id": 81648754,
-  "latest_submission_utc": "2026-12-24T14:47:12+00:00",
+  "attempted_problem_count": 1108,
+  "latest_submission_epoch": 1798168946,
+  "latest_submission_id": 81651858,
+  "latest_submission_utc": "2026-12-25T03:22:26+00:00",
   "recently_solved_problems": [
+    {
+      "contest_id": "abc460",
+      "difficulty": 1987,
+      "first_ac_epoch": 1798168946,
+      "index": "F",
+      "problem_id": "abc460_f",
+      "title": "Farthest Pair Query",
+      "url": "https://atcoder.jp/contests/abc460/tasks/abc460_f"
+    },
     {
       "contest_id": "abc350",
       "difficulty": 2058,
@@ -294,22 +303,12 @@
       "problem_id": "abc478_a",
       "title": "Grapes",
       "url": "https://atcoder.jp/contests/abc478/tasks/abc478_a"
-    },
-    {
-      "contest_id": "abc481",
-      "difficulty": 1326,
-      "first_ac_epoch": 1795182022,
-      "index": "E",
-      "problem_id": "abc481_e",
-      "title": "Most Brilliant Starry Sky",
-      "url": "https://atcoder.jp/contests/abc481/tasks/abc481_e"
     }
   ],
   "schema_version": 1,
-  "solved_problem_count": 1093,
-  "submission_count": 1898,
+  "solved_problem_count": 1094,
+  "submission_count": 1899,
   "submissions_by_jst_day_recent_90": {
-    "2026-04-07": 8,
     "2026-04-08": 2,
     "2026-04-09": 1,
     "2026-04-11": 9,
@@ -398,18 +397,19 @@
     "2026-12-06": 3,
     "2026-12-20": 1,
     "2026-12-23": 1,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-25": 1
   },
   "submissions_by_utc_year": {
     "2021": 50,
     "2024": 3,
     "2025": 914,
-    "2026": 931
+    "2026": 932
   },
   "unresolved_problem_count": 14,
   "user_id": "usausamikann",
   "verdict_counts": {
-    "AC": 1259,
+    "AC": 1260,
     "CE": 12,
     "MLE": 5,
     "RE": 61,

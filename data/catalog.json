@@ -6152,6 +6152,13 @@
     "is_experimental": false,
     "name": "x + y ≡ x + y"
   },
+  "abc460_f": {
+    "contest_id": "abc460",
+    "difficulty": 1987,
+    "index": "F",
+    "is_experimental": false,
+    "name": "Farthest Pair Query"
+  },
   "abc461_a": {
     "contest_id": "abc461",
     "difficulty": -988,
